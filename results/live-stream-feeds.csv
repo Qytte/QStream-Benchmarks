@@ -1,0 +1,7 @@
+feed,train_messages,test_messages,json_bytes,qstream_bytes,reduction_pct,raw_fallbacks,verified
+IoT sensor telemetry,500,2000,211984,30737,85.50,0,true
+Payment webhooks,500,2000,343475,125671,63.41,0,true
+Structured application logs,500,2000,369508,71496,80.65,0,true
+Product analytics events,500,2000,309864,55974,81.94,0,true
+E-commerce orders,500,2000,415629,66709,83.95,0,true
+Fleet GPS tracking,500,2000,253593,40805,83.91,0,true

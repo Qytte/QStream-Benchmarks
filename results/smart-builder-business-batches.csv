@@ -1,0 +1,7 @@
+data_type,train_files,test_files,avg_file_bytes,profile_bytes,qswift_turbo_reduction_pct,turbo_with_profile_reduction_pct,maximus_with_profile_reduction_pct
+Webhook events (JSON),200,50,346,8766,38.4,79.4,82.1
+Server log chunks,200,50,2167,65562,76.6,77.9,81.3
+IoT sensor readings (CSV),200,50,2217,33447,70.8,73.7,79
+Chat messages (JSON),200,50,257,6262,28.1,71,71.8
+Invoices (XML),200,50,809,29702,54.1,84.5,87.7
+Order records (CSV row batches),200,50,654,7110,67,68.4,72.9

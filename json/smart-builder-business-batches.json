@@ -1,0 +1,65 @@
+{
+ "generated": "offline program, linux-x64",
+ "batches": [
+  {
+   "name": "Webhook events (JSON)",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 346,
+   "profileBytes": 8766,
+   "turbo": 38.4,
+   "turboProfile": 79.4,
+   "maximusProfile": 82.1
+  },
+  {
+   "name": "Server log chunks",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 2167,
+   "profileBytes": 65562,
+   "turbo": 76.6,
+   "turboProfile": 77.9,
+   "maximusProfile": 81.3
+  },
+  {
+   "name": "IoT sensor readings (CSV)",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 2217,
+   "profileBytes": 33447,
+   "turbo": 70.8,
+   "turboProfile": 73.7,
+   "maximusProfile": 79
+  },
+  {
+   "name": "Chat messages (JSON)",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 257,
+   "profileBytes": 6262,
+   "turbo": 28.1,
+   "turboProfile": 71,
+   "maximusProfile": 71.8
+  },
+  {
+   "name": "Invoices (XML)",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 809,
+   "profileBytes": 29702,
+   "turbo": 54.1,
+   "turboProfile": 84.5,
+   "maximusProfile": 87.7
+  },
+  {
+   "name": "Order records (CSV row batches)",
+   "files": 50,
+   "trainFiles": 200,
+   "avgBytes": 654,
+   "profileBytes": 7110,
+   "turbo": 67,
+   "turboProfile": 68.4,
+   "maximusProfile": 72.9
+  }
+ ]
+}

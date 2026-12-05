@@ -1,0 +1,56 @@
+[
+ {
+  "feed": "IoT sensor telemetry",
+  "messages": 2000,
+  "jsonBytes": 211984,
+  "qstreamBytes": 30737,
+  "reductionPct": 85.5,
+  "rawFallbacks": 0,
+  "verified": true
+ },
+ {
+  "feed": "Payment webhooks",
+  "messages": 2000,
+  "jsonBytes": 343475,
+  "qstreamBytes": 125671,
+  "reductionPct": 63.41,
+  "rawFallbacks": 0,
+  "verified": true
+ },
+ {
+  "feed": "Structured application logs",
+  "messages": 2000,
+  "jsonBytes": 369508,
+  "qstreamBytes": 71496,
+  "reductionPct": 80.65,
+  "rawFallbacks": 0,
+  "verified": true
+ },
+ {
+  "feed": "Product analytics events",
+  "messages": 2000,
+  "jsonBytes": 309864,
+  "qstreamBytes": 55974,
+  "reductionPct": 81.94,
+  "rawFallbacks": 0,
+  "verified": true
+ },
+ {
+  "feed": "E-commerce orders",
+  "messages": 2000,
+  "jsonBytes": 415629,
+  "qstreamBytes": 66709,
+  "reductionPct": 83.95,
+  "rawFallbacks": 0,
+  "verified": true
+ },
+ {
+  "feed": "Fleet GPS tracking",
+  "messages": 2000,
+  "jsonBytes": 253593,
+  "qstreamBytes": 40805,
+  "reductionPct": 83.91,
+  "rawFallbacks": 0,
+  "verified": true
+ }
+]
