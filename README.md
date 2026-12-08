@@ -1,9 +1,9 @@
-# QStream Benchmarks — Trained Profiles for Every Compressor
+# QStream Benchmarks - Trained Profiles for Every Compressor
 
 Measured, reproducible benchmarks for **QStream**, Qytte's licensed profile technology, and its **Smart Builder** trainer.
 Website: [qytte.com/qstream](https://qytte.com/qstream) · Licensing: [qytte.com/licensing](https://qytte.com/licensing)
 
-QStream learns the repeated structure of one type of data — orders, logs, events, sensor readings — once, and stores it in a small fixed **profile**.
+QStream learns the repeated structure of one type of data — orders, logs, events, sensor readings - once, and stores it in a small fixed **profile**.
 Every later file or message of that type is stored without repeating that structure. It works with **all nine compressors**: QSwift Flash, Turbo and Maximus, and the six standard compressors in Qompress. Every file still restores on its own, and anything unusual is kept in its normal form, so output never grows.
 
 | Study | Scale | Headline |
@@ -29,7 +29,7 @@ In total about **14,800 verified test encodings** across four studies.
 
 ---
 
-## Study 1 — Live stream feeds
+## Study 1 - Live stream feeds
 
 Profile trained on 500 messages per feed, tested on 2,000 different messages. Feeds are generated to match common formats.
 
@@ -43,7 +43,7 @@ Profile trained on 500 messages per feed, tested on 2,000 different messages. Fe
 | Fleet GPS tracking | 2,000 | 253,593 | 40,805 | **83.91%** |
 | **Total** | **12,000** | **1,904,053** | **391,392** | **79.44%** |
 
-## Study 2 — Profiles across every compressor
+## Study 2 - Profiles across every compressor
 
 100 generated cloud-event JSON files (~4.7 KB each); 80 disjoint training files. Measured 2026-11-25.
 
@@ -62,7 +62,7 @@ Profile trained on 500 messages per feed, tested on 2,000 different messages. Fe
 
 QSwift rows also use the QSwift ID pack, which stores long identifiers as compact binary. Shared profile: 6,620 bytes (plus 6,220 bytes for the QSwift companion), stored once for the whole batch.
 
-## Study 3 — Nine-compressor container study
+## Study 3 - Nine-compressor container study
 
 100 generated cloud-event files; 80 separate training files. Every one of the 900 outputs restored and matched its SHA-256.
 
@@ -78,7 +78,7 @@ QSwift rows also use the QSwift ID pack, which stores long identifiers as compac
 | QSwift Turbo | 69.57% | **73.79%** | **18.65%** | 71.32% |
 | QSwift Maximus | 71.19% | **74.41%** | **16.38%** | 71.94% |
 
-## Study 4 — Smart Builder business batches
+## Study 4 - Smart Builder business batches
 
 Each profile trained on 200 files and tested on 50 different files of the same type.
 
@@ -95,7 +95,7 @@ Each profile trained on 200 files and tested on 50 different files of the same t
 
 ## How totals are counted
 
-- **Per file**: the size of each stored file — what every new file costs once the profile exists.
+- **Per file**: the size of each stored file - what every new file costs once the profile exists.
 - **Whole batch**: all files **plus** the shared profile counted once. The more files share one profile, the closer the batch figure gets to the per-file figure.
 - Training and test files never overlap. Totals come from summed bytes, never averaged percentages.
 
@@ -103,11 +103,11 @@ Each profile trained on 200 files and tested on 50 different files of the same t
 
 | Path | Contents |
 |---|---|
-| `results/live-stream-feeds.csv` | Study 1 — six live feeds |
-| `smart-builder/results/profile-results-by-compressor.csv` | Study 2 — ten compressor settings with profile cost |
-| `smart-builder/results/cloud-events-totals.csv` | Study 3 — nine-compressor totals |
-| `smart-builder/results/cloud-events-per-file.csv` | Study 3 — all 900 per-file results with SHA-256 |
-| `results/smart-builder-business-batches.csv` | Study 4 — six business data types |
+| `results/live-stream-feeds.csv` | Study 1 - six live feeds |
+| `smart-builder/results/profile-results-by-compressor.csv` | Study 2 - ten compressor settings with profile cost |
+| `smart-builder/results/cloud-events-totals.csv` | Study 3 - nine-compressor totals |
+| `smart-builder/results/cloud-events-per-file.csv` | Study 3 - all 900 per-file results with SHA-256 |
+| `results/smart-builder-business-batches.csv` | Study 4 - six business data types |
 | `json/` | Original frozen measurement files for all four studies |
 | `smart-builder/README.md` | Smart Builder guide and results |
 | `templates/` | Blank sheets for your own results |
