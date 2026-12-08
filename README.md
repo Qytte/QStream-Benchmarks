@@ -3,7 +3,7 @@
 Measured, reproducible benchmarks for **QStream**, Qytte's licensed profile technology, and its **Smart Builder** trainer.
 Website: [qytte.com/qstream](https://qytte.com/qstream) · Licensing: [qytte.com/licensing](https://qytte.com/licensing)
 
-QStream learns the repeated structure of one type of data — orders, logs, events, sensor readings - once, and stores it in a small fixed **profile**.
+QStream learns the repeated structure of one type of data - orders, logs, events, sensor readings - once, and stores it in a small fixed **profile**.
 Every later file or message of that type is stored without repeating that structure. It works with **all nine compressors**: QSwift Flash, Turbo and Maximus, and the six standard compressors in Qompress. Every file still restores on its own, and anything unusual is kept in its normal form, so output never grows.
 
 | Study | Scale | Headline |
@@ -19,12 +19,12 @@ In total about **14,800 verified test encodings** across four studies.
 
 ## Advantages at a glance
 
-- **Works with the compressor you already use**: Zstandard, Brotli, LZ4, zlib, gzip, Snappy or QSwift — choose per file, or let `auto` keep the smallest verified result.
+- **Works with the compressor you already use**: Zstandard, Brotli, LZ4, zlib, gzip, Snappy or QSwift - choose per file, or let `auto` keep the smallest verified result.
 - **Big gains on small files**: chat messages go from 28.1% to **71%** reduction; webhook events from 38.4% to **82.1%**.
 - **Zstandard 19 + QStream: 87.94%** reduction on cloud events, 58.35% smaller than Zstandard 19 alone.
-- **Every message independently restorable** — no shared stream state, no waiting for a block to fill.
+- **Every message independently restorable** - no shared stream state, no waiting for a block to fill.
 - **Profiles are fixed one-time files** with content-derived IDs: they never grow, and you can have as many as you need.
-- **Zstandard and zlib dictionary export** — use a profile inside your existing code with no new file format.
+- **Zstandard and zlib dictionary export** - use a profile inside your existing code with no new file format.
 - **Native C, Node and Python SDKs** read and write the same files.
 
 ---
